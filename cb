@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit: Campus Bus Route Optimization"
+git branch -M main
+git remote add origin https://github.com/jwavel/campus_bus_route_optimization.git
+git push -u origin main
